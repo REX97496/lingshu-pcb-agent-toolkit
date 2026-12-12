@@ -2,4 +2,4 @@ mcpServers:
   - name: easyeda
     command: node
     args:
-      - E:\project\easyeda-agent-kit\mcp\server.js
+      - E:\project\lingshu-pcb-agent-toolkit\mcp\server.js

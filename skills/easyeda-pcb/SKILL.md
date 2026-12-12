@@ -1,6 +1,6 @@
 ---
 name: easyeda-pcb
-description: Control EasyEDA Pro (嘉立创EDA专业版) through the EasyEDA Agent Kit MCP server or CLI — place parts, draw schematics, import to PCB, draw board outlines, route, run DRC, and verify the viewport. Use when a task involves EasyEDA, LCSC parts, PCB layout, schematic capture, or 嘉立创EDA.
+description: Control EasyEDA Pro (嘉立创EDA专业版) through the 灵枢 PCB Agent ToolKit MCP server or CLI — place parts, draw schematics, import to PCB, draw board outlines, route, run DRC, and verify the viewport. Use when a task involves EasyEDA, LCSC parts, PCB layout, schematic capture, or 嘉立创EDA.
 ---
 
 # EasyEDA PCB Agent Skill

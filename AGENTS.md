@@ -1,4 +1,4 @@
-# AGENTS.md — EasyEDA Agent Kit
+# AGENTS.md — 灵枢 PCB Agent ToolKit
 
 This repository is a **host-neutral** agent toolkit for EasyEDA Pro. It is not a
 DSH plugin. Keep it usable from any MCP client and from the CLI.

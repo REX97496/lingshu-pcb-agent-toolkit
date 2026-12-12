@@ -28,7 +28,7 @@ test('initialize negotiates a supported protocol', async () => {
   assert.equal(response.jsonrpc, '2.0')
   assert.equal(response.id, 1)
   assert.equal(response.result.protocolVersion, '2025-06-18')
-  assert.equal(response.result.serverInfo.name, 'easyeda-agent-kit')
+  assert.equal(response.result.serverInfo.name, 'lingshu-pcb-agent-toolkit')
   assert.ok(response.result.capabilities.tools)
 })
 

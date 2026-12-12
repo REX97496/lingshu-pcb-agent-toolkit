@@ -1,4 +1,6 @@
-# EasyEDA Agent Kit
+# 灵枢 PCB Agent ToolKit
+
+> 参赛项目：**嘉立创EDA AI生态热身赛** · **AI Agent 赛道** · `#嘉立创EDA AI生态热身赛`
 
 让任意支持 **MCP** 或 **CLI** 的 AI Agent 真正操作 **嘉立创EDA专业版 / EasyEDA Pro**：
 搜索立创商城器件、放元件、画原理图、导网表、转 PCB、画板框、布线、跑 DRC、看视口。
@@ -38,8 +40,8 @@ Continue，也可以被其他 Agent 框架直接调用。
 本包**没有运行时 npm 依赖**，克隆后即可用：
 
 ```bash
-git clone https://github.com/<you>/easyeda-agent-kit.git
-cd easyeda-agent-kit
+git clone https://github.com/REX97496/lingshu-pcb-agent-toolkit.git
+cd lingshu-pcb-agent-toolkit
 node cli.js --version
 node cli.js tools
 ```
@@ -75,7 +77,7 @@ https://jlc-ext.com/item/oshwhub/run-api-gateway
   "mcpServers": {
     "easyeda": {
       "command": "node",
-      "args": ["E:\\project\\easyeda-agent-kit\\mcp\\server.js"]
+      "args": ["E:\\project\\lingshu-pcb-agent-toolkit\\mcp\\server.js"]
     }
   }
 }
@@ -84,7 +86,7 @@ https://jlc-ext.com/item/oshwhub/run-api-gateway
 #### Claude Code
 
 ```bash
-claude mcp add --transport stdio easyeda -- node "E:\project\easyeda-agent-kit\mcp\server.js"
+claude mcp add --transport stdio easyeda -- node "E:\project\lingshu-pcb-agent-toolkit\mcp\server.js"
 ```
 
 #### Cursor
@@ -96,7 +98,7 @@ claude mcp add --transport stdio easyeda -- node "E:\project\easyeda-agent-kit\m
   "mcpServers": {
     "easyeda": {
       "command": "node",
-      "args": ["E:\\project\\easyeda-agent-kit\\mcp\\server.js"]
+      "args": ["E:\\project\\lingshu-pcb-agent-toolkit\\mcp\\server.js"]
     }
   }
 }
@@ -109,7 +111,7 @@ claude mcp add --transport stdio easyeda -- node "E:\project\easyeda-agent-kit\m
 ```toml
 [mcp_servers.easyeda]
 command = "node"
-args = ["E:\\project\\easyeda-agent-kit\\mcp\\server.js"]
+args = ["E:\\project\\lingshu-pcb-agent-toolkit\\mcp\\server.js"]
 ```
 
 #### Cline
@@ -121,7 +123,7 @@ Cline 的 MCP Settings JSON：
   "mcpServers": {
     "easyeda": {
       "command": "node",
-      "args": ["E:\\project\\easyeda-agent-kit\\mcp\\server.js"]
+      "args": ["E:\\project\\lingshu-pcb-agent-toolkit\\mcp\\server.js"]
     }
   }
 }
@@ -136,7 +138,7 @@ Cline 的 MCP Settings JSON：
   "mcpServers": {
     "easyeda": {
       "command": "node",
-      "args": ["E:\\project\\easyeda-agent-kit\\mcp\\server.js"]
+      "args": ["E:\\project\\lingshu-pcb-agent-toolkit\\mcp\\server.js"]
     }
   }
 }
@@ -151,7 +153,7 @@ mcpServers:
   - name: easyeda
     command: node
     args:
-      - E:\project\easyeda-agent-kit\mcp\server.js
+      - E:\project\lingshu-pcb-agent-toolkit\mcp\server.js
 ```
 
 ### 3. 加载 Agent Skill

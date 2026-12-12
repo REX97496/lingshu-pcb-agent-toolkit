@@ -1,7 +1,7 @@
 {
-  "name": "easyeda-agent-kit",
+  "name": "lingshu-pcb-agent-toolkit",
   "version": "0.1.0",
-  "description": "Universal agent toolkit for EasyEDA (JLCEDA): MCP server, CLI and Agent Skill. Works with Claude, Cursor, Codex, Cline, Windsurf and Continue.",
+  "description": "灵枢 PCB Agent ToolKit — 面向嘉立创EDA专业版的通用 AI Agent 工具包（MCP / CLI / Skill），兼容 Claude、Cursor、Codex、Cline、Windsurf、Continue。",
   "type": "module",
   "license": "MIT",
   "main": "./src/index.js",
