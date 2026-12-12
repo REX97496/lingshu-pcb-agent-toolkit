@@ -331,10 +331,44 @@ eda_status
 
 ---
 
+## 可运行测试案例（比赛）
+
+以下命令不依赖 EasyEDA 窗口，可在仓库根目录直接复现：
+
+| # | 输入 / 目的 | 执行命令 | 预期结果 |
+|---|---|---|---|
+| 1 | 验证 32 个工具注册表完整 | `node cli.js tools --json` | 输出 JSON 数组，长度 32，包含 `eda_status`、`eda_probe`、`eda_drc_summary`、`eda_route_check` |
+| 2 | 验证 MCP 初始化、`tools/list`、`tools/call` | `node test/mcp.test.mjs` | `tests 7`、`pass 7`、`fail 0` |
+| 3 | 验证 CLI、工具注册表、MCP 全量回归 | `npm test` | `tests 6 + 7 + 8` 全部通过，`fail 0` |
+
+真实 EDA 联通性另需安装 `run-api-gateway` 扩展并打开嘉立创EDA专业版，然后：
+
+```bash
+node cli.js status
+```
+
+预期返回 `bridge` 诊断、当前文档和 `edaConnected` 字段；没有打开 EDA 时返回
+`edaConnected:false`，但命令本身仍以 0 退出，便于 Agent 判断下一步。
+
+---
+
+## 实测状态与兼容性
+
+| 层 | 状态 | 说明 |
+|---|---|---|
+| Node.js 20+ CLI | 已实测 | `npm test` / `npm run check` 在本机通过 |
+| MCP stdio 协议 | 已实测（fake service） | `initialize`、`tools/list`、`tools/call` 全部覆盖 |
+| EasyEDA 真实桥接 | 待实测 | 需要安装扩展并打开 EDA；不要把 fake service 结果当成真实设计验收 |
+| Claude / Cursor / Codex / Cline / Windsurf / Continue | 配置样例已提供 | 逐版本实测待补；首次接入先用 `eda_status` 验证 |
+
+本包不声称“所有宿主均已逐版本实测”；模型厂商兼容性以实际接入记录为准。
+
+---
+
 ## 开发与测试
 
 ```bash
-npm test       # tools / MCP / CLI
+npm test       # tools / MCP / CLI，共 21 个测试
 npm run check  # node --check 所有入口
 ```
 
