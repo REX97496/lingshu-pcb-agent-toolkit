@@ -1,0 +1,54 @@
+{
+  "name": "easyeda-agent-kit",
+  "version": "0.1.0",
+  "description": "Universal agent toolkit for EasyEDA (JLCEDA): MCP server, CLI and Agent Skill. Works with Claude, Cursor, Codex, Cline, Windsurf and Continue.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./mcp": "./mcp/server.js",
+    "./skill": "./skills/easyeda-pcb/SKILL.md"
+  },
+  "bin": {
+    "easyeda": "./cli.js"
+  },
+  "files": [
+    "cli.js",
+    "mcp/**/*.js",
+    "src/**/*.js",
+    "lib/**/*.js",
+    "skills/**/*.md",
+    "docs/**/*.md",
+    "examples/**/*",
+    "AGENTS.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/tools.test.mjs && node test/mcp.test.mjs && node test/cli.test.mjs",
+    "check": "node --check cli.js && node --check mcp/server.js && node --check src/tools.js && node --check src/service.js && node --check src/result.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "easyeda",
+    "lceda",
+    "jlc",
+    "jlcpcb",
+    "pcb",
+    "schematic",
+    "mcp",
+    "model-context-protocol",
+    "agent",
+    "skill",
+    "cli",
+    "claude",
+    "cursor",
+    "codex",
+    "cline",
+    "windsurf",
+    "continue"
+  ]
+}

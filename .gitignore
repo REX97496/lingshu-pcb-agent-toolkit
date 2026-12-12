@@ -1,0 +1,6 @@
+node_modules/
+.easyeda-agent/
+captures/
+*.log
+*.tmp
+.DS_Store

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "easyeda": {
+      "command": "node",
+      "args": [
+        "E:\\project\\easyeda-agent-kit\\mcp\\server.js"
+      ],
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}

@@ -1,0 +1,3 @@
+[mcp_servers.easyeda]
+command = "node"
+args = ["E:\\project\\easyeda-agent-kit\\mcp\\server.js"]
